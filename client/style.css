@@ -1,0 +1,29 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+}
+
+canvas {
+  border: 2px solid black;
+  background: white;
+  margin-top: 20px;
+  cursor: crosshair;
+  position: relative;
+}
+
+#controls {
+  margin-top: 10px;
+}
+
+#userList {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.cursor {
+  position: absolute;
+  pointer-events: none;
+  font-size: 12px;
+  color: black;
+}
